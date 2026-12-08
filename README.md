@@ -53,21 +53,9 @@
 
 ---
 
-<h3> Rankings </h3>
-
 <p align="center">
   <img src="https://www.codewars.com/users/jieddev/badges/large" alt="Codewars Badge">
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jieddev&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jieddev&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-<p align="center">
-  <i>Build helpful software. Solve problems. Keep learning.</i>
-</p>
